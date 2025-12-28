@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "138111242548",
+    "project_id": "astro-wellness-app-2025",
+    "storage_bucket": "astro-wellness-app-2025.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138111242548:android:0284649efac44b0a3ad561",
+        "android_client_info": {
+          "package_name": "com.example.astro_wellness_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdvFZqlZzCFZRZtu-hkjZgffI24sgoY0w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
